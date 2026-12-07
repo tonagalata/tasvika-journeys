@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip planner · Tasvika Journeys</title>
+  <meta name="description" content="Add your flights and hotels and get a realistic day-by-day schedule for your trip to Zimbabwe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" style="position: static">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Tasvika Journeys, home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f5a32"/><path d="M9 20a8 8 0 0116 0z" fill="#e3a21a"/><path d="M7 23h20M10 26.5h14" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span class="brand-name"><b>Tasvika</b><small>JOURNEYS</small></span></a>
+      <a class="back" href="index.html"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>Back to site</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap planner-intro">
+      <h1>Plan your days</h1>
+      <p>Add your flights and where you are staying. We build a day-by-day schedule with real drive times, check-in times and activities timed for the best light and wildlife.</p>
+    </section>
+
+    <div class="wrap planner">
+      <form class="planner-form" aria-label="Trip details" onsubmit="return false">
+        <fieldset class="box">
+          <legend>Arriving</legend>
+          <div class="grid">
+            <label class="fld full">Airport<select id="arrAir"></select></label>
+            <label class="fld">Date<input type="date" id="arrDate"></label>
+            <label class="fld">Lands at<input type="time" id="arrTime"></label>
+            <label class="fld full">Flight number (optional)<input type="text" id="arrFlight" placeholder="e.g. SA 40"></label>
+          </div>
+        </fieldset>
+        <fieldset class="box">
+          <legend>Leaving</legend>
+          <div class="grid">
+            <label class="fld full">Airport<select id="depAir"></select></label>
+            <label class="fld">Date<input type="date" id="depDate"></label>
+            <label class="fld">Takes off at<input type="time" id="depTime"></label>
+            <label class="fld full">Flight number (optional)<input type="text" id="depFlight" placeholder="e.g. SA 41"></label>
+          </div>
+        </fieldset>
+        <div class="box">
+          <h2>Where you are staying</h2>
+          <div class="nights-line" id="nights-line"></div>
+          <div id="stays"></div>
+          <button type="button" class="btn btn-outline add-stay" id="add-stay">Add another stay</button>
+        </div>
+        <div class="box">
+          <h2 id="pace-label">Pace</h2>
+          <div class="pace" id="pace" role="group" aria-labelledby="pace-label"></div>
+          <p class="pace-note" id="pace-note"></p>
+        </div>
+      </form>
+
+      <section class="planner-out" aria-label="Your schedule" aria-live="polite">
+        <div class="out-head">
+          <div><h2>Your schedule</h2><div class="range" id="range"></div></div>
+          <div class="chips" id="chips"></div>
+        </div>
+        <div id="warnings"></div>
+        <ol class="days" id="days"></ol>
+        <p class="fineprint">Drive times are typical for good road conditions. We confirm every time with you before the trip, and plan to have you at the airport 2½ hours before take-off.</p>
+
+        <div class="send">
+          <div id="send-thanks" role="status" hidden>
+            <h3>Thank you. We have your plan.</h3>
+            <p>We will check every time, book what you need and reply with a quote.</p>
+          </div>
+          <form id="send-form">
+            <h3>Like this plan? Send it to us.</h3>
+            <p>We will book the transfers and activities and reply with a quote for your group.</p>
+            <div class="form">
+              <label class="fld">Full name<input type="text" name="name" required autocomplete="name"></label>
+              <label class="fld">Email<input type="email" name="email" required autocomplete="email"></label>
+              <button type="submit" class="btn btn-primary">Send my plan</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span><strong>Tasvika Journeys</strong> · Safaris, tours and travel in Zimbabwe</span>
+      <span>© 2026 Tasvika Journeys</span>
+    </div>
+  </footer>
+  <script src="js/planner.js"></script>
+</body>
+</html>
