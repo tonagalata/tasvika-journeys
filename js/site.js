@@ -4,10 +4,10 @@
   var tripSelect = document.getElementById('trip');
   var thanks = document.getElementById('thanks');
 
-  // "Enquire about this trip" picks that trip in the form.
-  document.querySelectorAll('[data-trip]').forEach(function (link) {
+  // "Enquire about this package" picks that package in the form.
+  document.querySelectorAll('[data-package]').forEach(function (link) {
     link.addEventListener('click', function () {
-      tripSelect.value = link.getAttribute('data-trip');
+      tripSelect.value = link.getAttribute('data-package');
     });
   });
 

@@ -1,7 +1,7 @@
 Put site photos here. Names the pages expect:
 
 - `hero.jpg`: wide landscape for the top of the home page
-- `team.jpg`: your team, a guide or a vehicle
-- One per trip: `victoria-falls.jpg`, `hwange.jpg`, `mana-pools.jpg`, `kariba.jpg`, `matobo.jpg`, `great-zimbabwe.jpg`, `eastern-highlands.jpg`, `gonarezhou.jpg`, `transfers.jpg`
+- One per package: `victoria-falls.jpg`, `hwange.jpg`, `kariba.jpg`, `eastern-highlands.jpg`, `great-zimbabwe.jpg`, `circuit.jpg`
+- Founders: `tatenda.jpg`, `steyn.jpg` (portrait, 4:5)
 
 Use photos you own or have a licence for. About 2000 px wide and under 500 KB each keeps pages fast.

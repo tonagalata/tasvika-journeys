@@ -4,7 +4,7 @@ Website for Tasvika Journeys: safaris, tours and travel across Zimbabwe.
 
 It is a plain static site (HTML, CSS and JavaScript) with no build step.
 
-- `index.html`: home page with trips, how it works and the enquiry form
+- `index.html`: home page with packages, who we host, services, how it works, founders and the enquiry form
 - `planner.html`: trip planner that turns flights and hotel stays into a day-by-day schedule
 - `css/style.css`: all styles
 - `js/site.js`: enquiry form behaviour on the home page
