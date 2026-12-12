@@ -27,10 +27,7 @@ In the repository on GitHub, go to **Settings → Pages**, set the source to **D
 
 ## Before going live
 
-1. **Photos.** Each grey box says which file it expects (for example `images/hero.jpg`). Add the photo to `images/` and replace the box with an image, for example:
-   ```html
-   <img class="photo hero-photo" src="images/hero.jpg" alt="Elephants at a waterhole in Hwange at sunset">
-   ```
+1. **Photos.** Five sections use free photos from Unsplash, loaded straight from Unsplash and credited in the footer. The Great Zimbabwe package still has a grey box: no free photo of the site was found. To use your own photos instead, add them to `images/` and change the `src` of the matching `<img>`, for example `src="images/hero.jpg"`.
 2. **Email.** Replace `[YOUR EMAIL]` in `index.html`, and point its link at `mailto:you@yourdomain.com`.
 3. **Enquiry form.** Forms on a static site need a form service to deliver messages. Create a form with a service such as Formspree, then set the form's `action` in `index.html` to the address it gives you. Until then, the form shows a thank-you message but sends nothing.
 4. **Planner times.** Drive times and activity times live at the top of `js/planner.js` (`TO`, `PAIR` and `ACT`). They are typical figures; adjust them to match your drivers and partners.

@@ -148,6 +148,8 @@ img.photo { display: block; width: 100%; object-fit: cover; padding: 0; }
 .site-footer { border-top: 1px solid var(--line); }
 .site-footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: var(--muted); }
 .site-footer strong { color: var(--ink); font-weight: 600; }
+.site-footer .credits { flex-basis: 100%; font-size: 13px; }
+.site-footer .credits a { color: var(--muted); }
 
 /* Planner */
 .back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; font-weight: 500; color: var(--ink); text-decoration: none; }
