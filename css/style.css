@@ -1,4 +1,4 @@
-/* Tasvika Journeys */
+/* TASTRUE */
 :root {
   --ink: #16201a;
   --body: #3d4740;
@@ -38,7 +38,9 @@ p { margin: 0; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
 .brand-name { display: flex; flex-direction: column; line-height: 1; }
 .brand-name b { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: -.02em; }
-.brand-name small { font-size: 10px; font-weight: 600; letter-spacing: .32em; color: var(--muted); margin-top: 3px; }
+.brand img { display: block; height: 60px; width: auto; }
+.brand-name b { letter-spacing: .02em; }
+.brand-name small { font-size: 10px; font-weight: 600; letter-spacing: .12em; white-space: nowrap; color: var(--muted); margin-top: 3px; }
 .nav { display: none; gap: 32px; }
 .nav a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; }
 .nav a:hover { color: var(--green); }
@@ -125,9 +127,7 @@ img.photo { display: block; width: 100%; object-fit: cover; padding: 0; }
 .services dt { font-weight: 600; }
 .services dd { margin: 2px 0 0; font-size: 15px; color: var(--body); }
 .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 32px; margin-top: 32px; }
-.team article { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
-.team .photo { flex: 0 0 140px; aspect-ratio: 4 / 5; font-size: 12px; }
-.team article > div:last-child { flex: 1 1 200px; }
+.team article { border-top: 2px solid var(--green); padding-top: 18px; }
 .team h3 { font-size: 22px; letter-spacing: -.015em; }
 .team .role { margin-top: 2px; font-size: 14px; font-weight: 600; color: var(--green); }
 .team p { margin-top: 10px; color: var(--body); font-size: 15px; }

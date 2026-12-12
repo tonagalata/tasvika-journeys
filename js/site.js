@@ -1,4 +1,4 @@
-// Tasvika Journeys: home page behaviour.
+// TASTRUE: home page behaviour.
 (function () {
   var form = document.getElementById('enquiry');
   var tripSelect = document.getElementById('trip');

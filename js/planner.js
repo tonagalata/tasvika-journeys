@@ -1,4 +1,4 @@
-// Tasvika Journeys trip planner.
+// TASTRUE trip planner.
 // Builds a day-by-day schedule from the traveller's flights and stays.
 // Drive and activity times are typical figures: review them against your own operations.
 (function () {

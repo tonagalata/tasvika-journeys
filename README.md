@@ -1,6 +1,6 @@
-# Tasvika Journeys
+# TASTRUE
 
-Website for Tasvika Journeys: safaris, tours and travel across Zimbabwe.
+Website for TASTRUE (Tailored Adventures, Safaris, Travel and Recreation Experiences): Taste the True Zimbabwe.
 
 It is a plain static site (HTML, CSS and JavaScript) with no build step.
 
